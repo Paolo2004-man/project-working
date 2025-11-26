@@ -1,0 +1,47 @@
+.metric-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.metric-selector-label {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+.metric-selector-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.metric-selector-button {
+  padding: 10px 16px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.metric-selector-button:hover {
+  border-color: #3498db;
+  background: #f0f8ff;
+}
+
+.metric-selector-button.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.metric-icon {
+  font-size: 1.1rem;
+}
+

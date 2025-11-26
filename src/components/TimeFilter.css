@@ -1,0 +1,40 @@
+.time-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.time-filter-label {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+.time-filter-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.time-filter-button {
+  padding: 8px 16px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  color: #555;
+}
+
+.time-filter-button:hover {
+  border-color: #3498db;
+  background: #f0f8ff;
+}
+
+.time-filter-button.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
